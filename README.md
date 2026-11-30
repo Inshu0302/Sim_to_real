@@ -76,7 +76,7 @@ sh scripts/train.sh -g 1 -d helios -c semseg-ptv3-helios-A3-dynamic -n A3-dynami
 
 ## Acknowledgements
 
-PTv3 and the training framework are from [Pointcept](https://github.com/Pointcept/Pointcept). The CGE branch follows He et al., *Domain-aware Category-level Geometry Learning for 3D Point Cloud Segmentation*, ICCV 2025. The LTN formulation follows Badreddine et al. (2022), *Logic Tensor Networks*, Artificial Intelligence 303.
+PTv3 and the training framework are from [Pointcept](https://github.com/Pointcept/Pointcept). The CGE branch follows He et al., *Domain-aware Category-level Geometry Learning Segmentation for 3D Point Clouds*, ICCV 2025. The LTN formulation follows Badreddine et al. (2022), *Logic Tensor Networks*, Artificial Intelligence 303.
 
 ## License
 
