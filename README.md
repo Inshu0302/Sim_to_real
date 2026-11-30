@@ -2,7 +2,7 @@
 
 **Inshu Chauhan, Mohammad Hassan Vali, Olli Seppänen** — Aalto University
 
-*ISPRS Journal of Photogrammetry and Remote Sensing* (under review)
+*ISPRS Journal of Photogrammetry and Remote Sensing*
 
 This repository contains the code of the Category-level Geometry Embedding (CGE) and Logic Tensor Network (LTN) branches used in the paper.
 
@@ -91,7 +91,6 @@ If you use this code, please cite:
   title   = {Domain generalisation via Neuro-symbolic {AI} for complex construction scene point cloud segmentation},
   author  = {Chauhan, Inshu and Vali, Mohammad Hassan and Sepp{\"a}nen, Olli},
   journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
-  year    = {2026},
-  note    = {Under review}
+  year    = {2026}
 }
 ```
