@@ -1,8 +1,18 @@
-# Sim_to_real: CGE and LTN branches for synthetic-to-real point-cloud segmentation
+# Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation
 
-Code for the domain-generalisation branches used in
+**Inshu Chauhan, Mohammad Hassan Vali, Olli Seppänen** — Aalto University
 
-> I. Chauhan et al., *Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation*, ISPRS Journal of Photogrammetry and Remote Sensing (under review).
+*ISPRS Journal of Photogrammetry and Remote Sensing* (under review)
+
+This repository contains the code of the Category-level Geometry Embedding (CGE) and Logic Tensor Network (LTN) branches used in the paper.
+
+## Pipeline
+
+![Pipeline overview](assets/pipeline.png)
+
+Labelled synthetic point clouds are generated from multi-trade IFC models by physics-based virtual laser scanning (HELIOS++). A Point Transformer V3 backbone is trained on these data with three layered domain-generalisation strategies (physics-motivated augmentation, CGE and LTN) and evaluated on unseen real TLS scans.
+
+## Code
 
 The backbone is Point Transformer V3 from the public [Pointcept](https://github.com/Pointcept/Pointcept) codebase. This repository adds two auxiliary branches on top of it:
 
@@ -67,3 +77,21 @@ sh scripts/train.sh -g 1 -d helios -c semseg-ptv3-helios-A3-dynamic -n A3-dynami
 ## Acknowledgements
 
 PTv3 and the training framework are from [Pointcept](https://github.com/Pointcept/Pointcept). The CGE branch follows He et al., *Domain-aware Category-level Geometry Learning for 3D Point Cloud Segmentation*, ICCV 2025. The LTN formulation follows Badreddine et al. (2022), *Logic Tensor Networks*, Artificial Intelligence 303.
+
+## License
+
+This code is released under the [MIT License](LICENSE). Pointcept and PTv3 are subject to their own licence.
+
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{chauhan2026domain,
+  title   = {Domain generalisation via Neuro-symbolic {AI} for complex construction scene point cloud segmentation},
+  author  = {Chauhan, Inshu and Vali, Mohammad Hassan and Sepp{\"a}nen, Olli},
+  journal = {ISPRS Journal of Photogrammetry and Remote Sensing},
+  year    = {2026},
+  note    = {Under review}
+}
+```

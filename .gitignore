@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-exp/
-data/
-*.pt
-*.pth
